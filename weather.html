@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Prediction</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<nav>
+
+    <h2>🌱 AI Farming Assistant</h2>
+
+    <ul>
+
+        <li><a href="/">Home</a></li>
+
+        <li><a href="/crop">Crop</a></li>
+
+        <li><a href="/disease">Disease</a></li>
+
+        <li><a href="/contact">Contact</a></li>
+
+    </ul>
+
+</nav>
+
+<div class="form-container">
+
+    <h1>🌦️ Weather Prediction</h1>
+
+    <form method="POST">
+
+        <input
+            type="text"
+            name="city"
+            placeholder="Enter City Name"
+            required
+        >
+
+        <button type="submit">
+            Get Weather
+        </button>
+
+    </form>
+
+    {% if weather %}
+
+    <div class="result">
+
+        <h2>{{ weather.city }}</h2>
+
+        <p><strong>Temperature:</strong> {{ weather.temperature }}</p>
+
+        <p><strong>Humidity:</strong> {{ weather.humidity }}</p>
+
+        <p><strong>Condition:</strong> {{ weather.condition }}</p>
+
+    </div>
+
+    {% endif %}
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,799 @@
+/* ===========================================
+   AI PERSONAL FARMING ASSISTANT
+   STYLE.CSS - PART 1
+=========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background-image:
+        linear-gradient(rgba(0,0,0,.45),
+        rgba(0,0,0,.45)),
+        url("../images/farm.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    min-height:100vh;
+
+    color:white;
+
+}
+
+/* =========================
+      Overlay
+========================= */
+
+.overlay{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    top:0;
+    left:0;
+
+    background:rgba(0,0,0,.15);
+
+    z-index:-1;
+
+}
+
+/* =========================
+      NAVBAR
+========================= */
+
+nav{
+
+    position:fixed;
+
+    top:0;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 8%;
+
+    background:rgba(0,0,0,.35);
+
+    backdrop-filter:blur(10px);
+
+    z-index:999;
+
+}
+
+.logo{
+
+    font-size:28px;
+
+    color:#7CFC00;
+
+    font-weight:700;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+}
+
+nav ul li{
+
+    margin-left:30px;
+
+}
+
+nav ul li a{
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+    color:#7CFC00;
+
+}
+
+/* =========================
+        HERO
+========================= */
+
+.hero{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    height:100vh;
+
+    padding:20px;
+
+}
+
+.hero-box{
+
+    width:720px;
+
+    padding:50px;
+
+    background:rgba(255,255,255,.12);
+
+    border-radius:25px;
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    box-shadow:0 10px 40px rgba(0,0,0,.5);
+
+}
+
+.hero-box h1{
+
+    font-size:52px;
+
+    margin-bottom:20px;
+
+}
+
+.hero-box span{
+
+    color:#7CFC00;
+
+}
+
+.hero-box p{
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+/* =========================
+        BUTTONS
+========================= */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.btn,
+.btn2{
+
+    text-decoration:none;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.4s;
+
+}
+
+.btn{
+
+    background:#32CD32;
+
+    color:white;
+
+}
+
+.btn:hover{
+
+    background:#228B22;
+
+    transform:translateY(-5px);
+
+}
+
+.btn2{
+
+    background:white;
+
+    color:#228B22;
+
+}
+
+.btn2:hover{
+
+    background:#7CFC00;
+
+    color:black;
+
+    transform:translateY(-5px);
+
+}
+
+/* =========================
+      FORM CONTAINER
+========================= */
+
+.form-container{
+
+    width:500px;
+
+    margin:130px auto;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+
+}
+
+.form-container h1{
+
+    margin-bottom:30px;
+
+    color:#7CFC00;
+
+}
+
+/* ---------- Login Page ---------- */
+
+.login-container{
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-box{
+    width:420px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+.login-box h1{
+    color:#7CFC00;
+    margin-bottom:30px;
+}
+
+/* ---------- Inputs ---------- */
+
+input,
+select{
+
+    width:100%;
+
+    padding:15px;
+
+    margin:12px 0;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    background:rgba(255,255,255,.9);
+
+    color:#333;
+
+}
+
+/* ---------- File Upload ---------- */
+
+input[type=file]{
+
+    background:white;
+
+    cursor:pointer;
+
+}
+
+/* ---------- Buttons ---------- */
+
+button{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-top:20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#32CD32;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#228B22;
+
+    transform:translateY(-3px);
+
+}
+
+/* ---------- Back Link ---------- */
+
+.login-box a{
+
+    display:block;
+
+    margin-top:20px;
+
+    text-decoration:none;
+
+    color:white;
+
+}
+
+.login-box a:hover{
+
+    color:#7CFC00;
+
+}
+
+/* ---------- Result Box ---------- */
+
+.result{
+
+    margin-top:30px;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(10px);
+
+}
+
+.result h2{
+
+    color:#7CFC00;
+
+    margin-bottom:15px;
+
+}
+
+.result h3{
+
+    color:white;
+
+    font-size:28px;
+
+}
+
+.result p{
+
+    margin:10px 0;
+
+    font-size:18px;
+
+}
+
+/* ---------- Uploaded Image ---------- */
+
+.result img{
+
+    width:100%;
+
+    border-radius:15px;
+
+    margin-top:20px;
+
+    border:3px solid white;
+
+}
+
+/* ---------- Flash Messages ---------- */
+
+.flash{
+
+    padding:12px;
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+
+    font-weight:bold;
+
+}
+
+.success{
+
+    background:#28a745;
+
+    color:white;
+
+}
+
+.danger{
+
+    background:#dc3545;
+
+    color:white;
+
+}
+
+.info{
+
+    background:#17a2b8;
+
+    color:white;
+
+}
+
+/* ---------- Floating Leaves ---------- */
+
+.leaf{
+    position:fixed;
+    font-size:35px;
+    animation:fall 12s linear infinite;
+    opacity:0.8;
+    z-index:1;
+    pointer-events:none;
+}
+
+.leaf1{
+    left:5%;
+    animation-delay:0s;
+}
+
+.leaf2{
+    left:30%;
+    animation-delay:3s;
+}
+
+.leaf3{
+    left:60%;
+    animation-delay:6s;
+}
+
+.leaf4{
+    left:85%;
+    animation-delay:9s;
+}
+
+@keyframes fall{
+
+    0%{
+        transform:translateY(-100px) rotate(0deg);
+    }
+
+    100%{
+        transform:translateY(110vh) rotate(360deg);
+    }
+
+}
+
+/* ---------- Moving Clouds ---------- */
+
+.cloud{
+
+    position:fixed;
+
+    width:220px;
+    height:70px;
+
+    background:white;
+
+    border-radius:50px;
+
+    opacity:.65;
+
+    z-index:0;
+
+}
+
+.cloud::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:90px;
+    height:90px;
+
+    background:white;
+
+    border-radius:50%;
+
+    top:-40px;
+    left:25px;
+
+}
+
+.cloud::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:110px;
+    height:110px;
+
+    background:white;
+
+    border-radius:50%;
+
+    top:-55px;
+    right:25px;
+
+}
+
+.cloud1{
+
+    top:80px;
+
+    animation:cloudMove 55s linear infinite;
+
+}
+
+.cloud2{
+
+    top:170px;
+
+    animation:cloudMove 70s linear infinite;
+
+    animation-delay:10s;
+
+}
+
+.cloud3{
+
+    top:260px;
+
+    animation:cloudMove 85s linear infinite;
+
+    animation-delay:20s;
+
+}
+
+@keyframes cloudMove{
+
+    from{
+        left:-300px;
+    }
+
+    to{
+        left:110%;
+    }
+
+}
+
+/* ---------- Fade Animation ---------- */
+
+.hero-box,
+.form-container,
+.login-box{
+
+    animation:fadeUp 1s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ---------- Footer ---------- */
+
+footer{
+
+    width:100%;
+
+    text-align:center;
+
+    padding:20px;
+
+    margin-top:50px;
+
+    background:rgba(0,0,0,.35);
+
+    color:white;
+
+}
+
+/* ---------- Scrollbar ---------- */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ddd;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#32CD32;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#228B22;
+
+}
+
+/* ---------- Responsive ---------- */
+
+@media(max-width:900px){
+
+nav{
+
+    flex-direction:column;
+
+    padding:15px;
+
+}
+
+nav ul{
+
+    margin-top:15px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+nav ul li{
+
+    margin:8px;
+
+}
+
+.hero-box{
+
+    width:90%;
+
+    padding:35px;
+
+}
+
+.form-container{
+
+    width:90%;
+
+}
+
+.login-box{
+
+    width:90%;
+
+}
+
+.hero-box h1{
+
+    font-size:38px;
+
+}
+
+.hero-box p{
+
+    font-size:17px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.hero-box h1{
+
+    font-size:28px;
+
+}
+
+.hero-box p{
+
+    font-size:15px;
+
+}
+
+.buttons{
+
+    flex-direction:column;
+
+}
+
+.btn,
+.btn2{
+
+    width:100%;
+
+}
+
+}

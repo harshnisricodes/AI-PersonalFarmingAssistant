@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="leaf leaf1">🍃</div>
+<div class="leaf leaf2">🍃</div>
+<div class="leaf leaf3">🍃</div>
+<div class="leaf leaf4">🍃</div>
+
+<div class="navbar">
+    <h2>🌱 AI Personal Farming Assistant</h2>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/crop">Crop</a>
+        <a href="/weather">Weather</a>
+        <a href="/disease">Disease</a>
+        <a href="/chatbot">Chatbot</a>
+    </div>
+</div>
+
+<div class="hero">
+    <h1>🚜 Farmer Dashboard</h1>
+    <p>Everything you need for smart farming in one place.</p>
+</div>
+
+<div class="features">
+
+    <div class="card">
+        <h2>🌾 Crop Recommendation</h2>
+        <p>Find the best crop based on soil and season.</p>
+        <a href="/crop" class="btn">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>🌦️ Weather</h2>
+        <p>Check weather conditions before farming.</p>
+        <a href="/weather" class="btn">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>🍃 Disease Detection</h2>
+        <p>Identify plant diseases quickly.</p>
+        <a href="/disease" class="btn">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>🤖 AI Chatbot</h2>
+        <p>Ask farming questions anytime.</p>
+        <a href="/chatbot" class="btn">Open</a>
+    </div>
+
+</div>
+
+</body>
+</html>

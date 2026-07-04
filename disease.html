@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Disease Detection</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<nav>
+
+    <h2>🌱 AI Farming Assistant</h2>
+
+    <ul>
+
+        <li><a href="/">Home</a></li>
+
+        <li><a href="/crop">Crop</a></li>
+
+        <li><a href="/weather">Weather</a></li>
+
+        <li><a href="/contact">Contact</a></li>
+
+    </ul>
+
+</nav>
+
+<div class="form-container">
+
+    <h1>🍂 Plant Disease Detection</h1>
+
+    <p>Upload a leaf image to identify the plant disease.</p>
+
+    <form method="POST" enctype="multipart/form-data">
+
+        <input
+            type="file"
+            name="image"
+            accept="image/*"
+            required
+        >
+
+        <button type="submit">
+            Detect Disease
+        </button>
+
+    </form>
+
+    {% if image %}
+
+        <div class="result">
+
+            <h2>Uploaded Image</h2>
+
+            <img src="/{{ image }}"
+                 alt="Uploaded Plant"
+                 style="width:300px; border-radius:15px; margin-top:20px;">
+
+        </div>
+
+    {% endif %}
+
+    {% if prediction %}
+
+        <div class="result">
+
+            <h2>Prediction</h2>
+
+            <h3>{{ prediction }}</h3>
+
+        </div>
+
+    {% endif %}
+
+</div>
+
+</body>
+</html>

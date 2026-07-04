@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Recommendation</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<nav>
+    <h2>🌱 AI Farming Assistant</h2>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/weather">Weather</a></li>
+        <li><a href="/disease">Disease</a></li>
+        <li><a href="/contact">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="form-container">
+
+    <h2>🌾 Crop Recommendation</h2>
+
+    <form method="POST">
+
+        <label>📍 Location</label>
+        <input type="text" name="location" placeholder="Enter your location" required>
+
+        <label>🌱 Soil Type</label>
+        <select name="soil" required>
+            <option value="">Select Soil Type</option>
+            <option>Black Soil</option>
+            <option>Red Soil</option>
+            <option>Alluvial Soil</option>
+            <option>Clay Soil</option>
+            <option>Sandy Soil</option>
+            <option>Loamy Soil</option>
+        </select>
+
+        <label>🌦 Season</label>
+        <select name="season" required>
+            <option value="">Select Season</option>
+            <option>Kharif</option>
+            <option>Rabi</option>
+            <option>Summer</option>
+        </select>
+
+        <button type="submit">Get Recommendation</button>
+
+    </form>
+
+    {% if details %}
+
+    <div class="result">
+
+        <h2>🌾 Crop Recommendation Result</h2>
+
+        <p><strong>📍 Location:</strong> {{ details.location }}</p>
+        <p><strong>🌾 Recommended Crop:</strong> {{ details.crop }}</p>
+        <p><strong>💧 Water Requirement:</strong> {{ details.water }}</p>
+        <p><strong>🌡 Temperature:</strong> {{ details.temperature }}</p>
+        <p><strong>⚖ Soil pH:</strong> {{ details.ph }}</p>
+        <p><strong>⏳ Crop Duration:</strong> {{ details.duration }}</p>
+        <p><strong>🧪 Fertilizer:</strong> {{ details.fertilizer }}</p>
+        <p><strong>📈 Estimated Yield:</strong> {{ details.yield }}</p>
+        <p><strong>🦠 Common Disease:</strong> {{ details.disease }}</p>
+        <p><strong>🛡 Prevention:</strong> {{ details.prevention }}</p>
+        <p><strong>🌱 Best Sowing Time:</strong> {{ details.sowing }}</p>
+        <p><strong>🌾 Harvest Time:</strong> {{ details.harvest }}</p>
+
+    </div>
+
+    {% endif %}
+
+</div>
+
+</body>
+</html>
